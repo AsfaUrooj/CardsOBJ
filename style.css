@@ -1,0 +1,42 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+#profilecards{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 12%;
+}
+.card{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(120, 123, 123);
+    text-align: center;
+    padding-top: 2px;
+    border: 2px solid rgb(6, 6, 6);
+    border-radius: 5px;
+}
+.details{
+    padding-left: 20px;
+    padding-bottom: 20px;
+    text-align: left;
+}
+img{
+    width: 50%;
+    padding: 20px;
+    border-radius: 50%;
+}
+button{
+   padding: 8px 15px;
+   font-size: medium;
+   border-radius: 20px ;
+   border:  2px solid white;
+   background-color: black;
+   color: rgb(120, 123, 123);;
+}
+.btn{
+    text-align: center;
+    margin-top: 20px;
+}
+
+
